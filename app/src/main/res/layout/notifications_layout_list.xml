@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="340dp"
+    android:background="#E95322"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:gravity="center"
+        android:id="@+id/cook"
+        android:layout_margin="35dp"
+        android:background="@drawable/layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:orientation="horizontal">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/cookware"
+            android:src="@drawable/cookware"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="110dp"
+        android:layout_height="53dp"
+        app:layout_constraintStart_toEndOf="@+id/cook"
+        android:layout_marginStart="40dp"
+        app:layout_constraintTop_toTopOf="@id/cook"
+        app:layout_constraintBottom_toBottomOf="@+id/cook"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We have added
+a product you might like."
+            android:textStyle="bold"
+            android:textSize="14sp"
+android:id="@+id/text_content"
+            android:textColor="@color/white"
+            android:layout_gravity="center"/>
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginTop="30dp"
+        android:background="#FFDECE"
+        android:layout_margin="30dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cook" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

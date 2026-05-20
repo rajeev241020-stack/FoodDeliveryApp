@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Music_Activity">
+<ImageView
+    android:layout_width="match_parent"
+    android:layout_height="300dp"
+    android:src="@drawable/music_image"
+    android:scaleType="centerCrop"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    android:id="@+id/music_image"/>
+    <androidx.appcompat.widget.AppCompatSeekBar
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/music_image"
+        android:layout_margin="20dp"
+        android:id="@+id/seek_bar"/>
+
+<ImageButton
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="20dp"
+    android:layout_marginStart="120dp"
+    android:src="@drawable/baseline_pause_circle_filled_24"
+    app:layout_constraintStart_toStartOf="parent"
+    android:id="@+id/pause"
+    app:layout_constraintTop_toBottomOf="@+id/seek_bar"/>
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:src="@drawable/baseline_pause_circle_filled_24"
+        app:layout_constraintStart_toEndOf="@+id/pause"
+        android:id="@+id/start"
+        app:layout_constraintTop_toBottomOf="@+id/seek_bar"/>
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:src="@drawable/baseline_pause_circle_filled_24"
+        app:layout_constraintStart_toEndOf="@+id/start"
+        android:id="@+id/stops"
+        app:layout_constraintTop_toBottomOf="@+id/seek_bar"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,220 @@
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:background="@color/yellow_f"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+tools:context=".Fragment.Recommend_Fragment"
+>
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="60dp"
+    android:id="@+id/title"
+    android:layout_marginStart="24dp"
+    android:layout_marginEnd="24dp"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/back_arrow"
+        android:layout_marginTop="10dp"
+        android:layout_alignParentStart="true"
+        android:background="@color/yellow_f"
+        android:id="@+id/home_activity"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recommendations"
+        android:textSize="28sp"
+        android:gravity="center"
+        style="@style/TextAppearance.AppCompat.Widget.ActionBar.Title"
+        android:layout_marginStart="10dp"
+        android:layout_alignParentEnd="true"
+        android:layout_toEndOf="@+id/home_activity"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:id="@+id/best_seller_titles"/>
+</RelativeLayout>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:background="@drawable/meal_drawble"
+    app:layout_constraintTop_toTopOf="parent"
+    android:layout_marginTop="130dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Discover the dishes \n recommended by the chef."
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:id="@+id/title_beast_seller"
+        android:textColor="@color/app_orange"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:layout_margin="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/title_beast_seller"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_margin="10dp"
+            android:layout_height="wrap_content">
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="175dp"
+                android:layout_height="161dp"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/shape_photo"
+                android:src="@drawable/chocolate_and_fresh"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:id="@+id/image_recommend_show"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:id="@id/recommend_price_layout"
+               app:layout_constraintStart_toEndOf="@+id/image_recommend_show"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="$15.00"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="3dp"
+                    android:layout_gravity="center"
+                    android:textColor="@color/app_orange"
+                    android:id="@+id/recommend_price"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="150dp"
+                android:layout_margin="5dp"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/name_best_seller_layout"
+                app:layout_constraintStart_toEndOf="@+id/image_recommend_show"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textColor="@color/black_f"
+                    android:textSize="16sp"
+                    android:text="Chocolate and Fresh Fruit Crepes"
+                    android:id="@+id/name_best_seller"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="155dp"
+                android:layout_marginTop="10dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="@id/name_best_seller_layout"
+             app:layout_constraintStart_toStartOf="@+id/name_best_seller_layout"
+                app:layout_constraintTop_toBottomOf="@+id/name_best_seller_layout">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:id="@+id/context_best_seller"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit."/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:gravity="center"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:background="@drawable/shape"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/rating_best_seller"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:layout_marginStart="5dp"
+                    android:text="3.7"
+                    android:textColor="@color/white" />
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/rating"
+                    android:padding="5dp"/>
+            </LinearLayout>
+            <ImageButton
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/cart_small"
+                android:id="@+id/cart_baset_seller"
+                android:background="@drawable/cart_layout_best_seller"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                app:layout_constraintTop_toTopOf="@id/recommend_price_layout"
+                app:layout_constraintStart_toEndOf="@+id/recommend_price_layout"
+                app:layout_constraintBottom_toBottomOf="@id/recommend_price_layout"
+                android:orientation="horizontal">
+                <ImageButton
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/shape"
+                    android:src="@drawable/minous"
+                    android:id="@+id/snack_minus"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1"
+                    android:id="@+id/quantity_number"
+                    android:textSize="20sp"
+                    android:layout_marginEnd="10dp"
+                    android:textColor="@color/black_f"
+                    android:layout_marginStart="8dp"/>
+                <ImageButton
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/shape"
+                    android:src="@drawable/add"
+                    android:id="@+id/snack_add"/>
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:listitem="@layout/layout_beast_seller"
+            android:id="@+id/best_seller_recyclerview"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+<androidx.fragment.app.FragmentContainerView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/fragment_containers_details"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

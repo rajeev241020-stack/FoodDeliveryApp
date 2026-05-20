@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="#E95322"
+    android:layout_height="match_parent"
+    tools:context=".Launch_welocome_Screen">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/screen_hide_welcome"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintVertical_bias="0.3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:id="@+id/image_yum_quick"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:src="@drawable/group_270__1_"/>
+    <LinearLayout
+        android:layout_width="300dp"
+        android:layout_height="35dp"
+        android:gravity="center"
+        android:layout_marginTop="45dp"
+        android:id="@+id/text_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/image_yum_quick"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod."
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:textStyle="normal"
+            android:typeface="normal"/>
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="207dp"
+        android:layout_height="wrap_content"
+      android:minHeight="45dp"
+        android:layout_margin="20dp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:text="Log In"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:id="@+id/log_in_bt"
+        android:typeface="serif"
+        app:layout_constraintTop_toBottomOf="@+id/text_content"
+        android:textColor="@color/orange_f"
+        android:background="@drawable/bt_log_drawable"
+        android:textSize="24sp"/>
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="207dp"
+        android:layout_height="wrap_content"
+        android:minHeight="45dp"
+        android:textStyle="bold"
+        android:typeface="serif"
+        android:textAllCaps="false"
+        android:text="Sign Up"
+        android:id="@+id/sign_up_123"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/log_in_bt"
+        android:textColor="@color/orange_f"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bt_sign_up_drawable"
+        android:textSize="24sp"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+<FrameLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/fragment_containers"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

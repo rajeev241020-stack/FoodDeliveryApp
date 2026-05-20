@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_IMAGES"
+        tools:ignore="PhotoAndVideoPolicy,SelectedPhotoAccess" />
+
+    <application
+        android:name=".RoomDataBase.SnackApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FoodDeliveryApp">
+        <activity
+            android:name=".Music_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Snacks_Details_Actvity"
+            android:exported="false" />
+        <activity
+            android:name=".Meenu_Actvity"
+            android:exported="false" />
+        <activity
+            android:name=".ForPractice_Purpose"
+            android:exported="false" />
+        <activity
+            android:name=".drawaer_layout"
+            android:exported="false" />
+        <activity
+            android:name=".Home_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Sign_Up_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Log_In_Page_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".Launch_welocome_Screen"
+            android:exported="false" />
+        <activity
+            android:name=".Launch_Screen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

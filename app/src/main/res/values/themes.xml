@@ -1,0 +1,45 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.FoodDeliveryApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+    <style name="shape_image">
+        <item name="cornerSize">20dp</item>
+        <item name="cornerFamily">rounded</item>
+    </style>
+    <style name="shape_photo">
+        <item name="cornerSize">30dp</item>
+        <item name="cornerFamily">rounded</item>
+    </style>
+    <style name="shape_img">
+        <item name="cornerSize">20dp</item>
+        <item name="cornerFamily">rounded</item>
+    </style>
+    <style name="shape_images">
+       <item name="cornerFamilyTopRight">rounded</item>
+        <item name="cornerFamilyBottomRight">rounded</item>
+        <item name="cornerSizeTopRight">20dp</item>
+        <item name="cornerSizeBottomRight">20dp</item>
+    </style>
+<style name="chips" parent="@style/Widget.Material3.Chip.Filter">
+    <item name="chipBackgroundColor">@color/order_chip</item>
+    <item name="android:textColor">@color/chip_text_color</item>
+</style>
+    <style name="custom_chip" parent="Widget.MaterialComponents.Chip.Filter" >
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipBackgroundColor">@color/order_chip</item>
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:minHeight">36dp</item>
+    </style>
+</resources>
